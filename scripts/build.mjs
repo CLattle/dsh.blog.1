@@ -291,8 +291,8 @@ async function main() {
     lang: site.lang,
     start_url: homePath,
     display: 'standalone',
-    background_color: '#f3eee3',
-    theme_color: '#c65d36',
+    background_color: '#0d0e10',
+    theme_color: '#d7ff3f',
     icons: [
       {
         src: withBase(basePath, '/favicon.svg'),

@@ -1,32 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-label="鼠尾草绿底色上的一张浏览器小卡片与一行标题">
-  <defs>
-    <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="2" fill="#1f3329" opacity="0.22"/>
-    </pattern>
-  </defs>
-  <rect width="1600" height="1200" fill="#c4cdb5"/>
-  <rect x="58" y="58" width="1484" height="1084" fill="none" stroke="#1f3329" stroke-width="2" opacity="0.55"/>
-  <rect x="690" y="110" width="840" height="560" fill="url(#dots)"/>
-  <g transform="rotate(5 1150 610)">
-    <rect x="1022" y="356" width="610" height="640" rx="22" fill="#1f3329" opacity="0.16" transform="translate(18 20)"/>
-    <rect x="900" y="320" width="580" height="650" rx="22" fill="#f3eddc" stroke="#1f3329" stroke-width="4"/>
-    <path d="M900 412H1480" stroke="#1f3329" stroke-width="4"/>
-    <circle cx="944" cy="366" r="12" fill="#c76b3f"/>
-    <circle cx="984" cy="366" r="12" fill="#1f3329" opacity="0.55"/>
-    <circle cx="1024" cy="366" r="12" fill="none" stroke="#1f3329" stroke-width="3"/>
-    <g transform="translate(1190 558)" stroke="#c76b3f" stroke-width="8" stroke-linecap="round" fill="none">
-      <path d="M0-92V92M-92 0H92M-65-65 65 65M65-65-65 65"/>
-    </g>
-    <g stroke="#1f3329" stroke-linecap="round">
-      <line x1="976" y1="760" x2="1404" y2="760" stroke-width="22"/>
-      <line x1="976" y1="816" x2="1240" y2="816" stroke-width="22" opacity="0.4"/>
-      <line x1="976" y1="888" x2="1280" y2="888" stroke-width="22" opacity="0.4"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="青色街头海报：深色圆形中的浏览器窗口与“YOUR OWN CORNER”大字">
+  <title>青色街头海报：深色圆形中的浏览器窗口与“YOUR OWN CORNER”大字</title>
+  <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="3.1" fill="#ff5a1f"/></pattern></defs>
+<rect width="1600" height="1000" fill="#52e4f0"/>
+  <rect x="0" y="0" width="1600" height="14" fill="#0b0c0d"/>
+  <rect x="952" y="120" width="600" height="730" fill="url(#dots)" opacity="0.55"/>
+  <path d="M64 232h22M75 221v22M888 204h22M899 193v22" stroke="#0b0c0d" stroke-width="4" fill="none"/>
+  <polygon points="900.6,106.6 903.6,140.6 930.2,119.1 915.8,150.1 949.5,144.8 921.5,164.4 953.4,176.6 919.4,179.6 940.9,206.2 909.9,191.8 915.2,225.5 895.6,197.5 883.4,229.4 880.4,195.4 853.8,216.9 868.2,185.9 834.5,191.2 862.5,171.6 830.6,159.4 864.6,156.4 843.1,129.8 874.1,144.2 868.8,110.5 888.4,138.5" fill="#d7ff3f" stroke="#0b0c0d" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="68" y="56" width="304" height="44" fill="#0b0c0d"/>
+<text x="82" y="86.8" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="24" fill="#d7ff3f" font-weight="700" letter-spacing="2.2">BUILD MODE // ON</text>
+  <text x="1532" y="88" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="22" fill="#0b0c0d" font-weight="700" letter-spacing="2.4" text-anchor="end">FIELD NOTES — NO. 05</text>
+  <line x1="68" y1="120" x2="1532" y2="120" stroke="#0b0c0d" stroke-width="2" opacity="0.45"/>
+  <text x="62" y="434" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="196" fill="#0b0c0d" letter-spacing="-1.5">YOUR OWN</text>
+  <g transform="rotate(-2 470 630)">
+    <rect x="58" y="548" width="904" height="230" fill="#0b0c0d"/>
+    <rect x="46" y="534" width="904" height="230" fill="#d7ff3f" stroke="#0b0c0d" stroke-width="8"/>
+    <text x="72" y="688" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="236" fill="#0b0c0d" letter-spacing="-2">CORNER.</text>
+    <circle cx="886" cy="650" r="42" fill="#ff5a1f" stroke="#0b0c0d" stroke-width="7"/>
+    <g transform="translate(886 650) rotate(10)" fill="none" stroke="#0b0c0d" stroke-width="8" stroke-linecap="round"><path d="M0 -24V24" transform="rotate(0)"/><path d="M0 -24V24" transform="rotate(45)"/><path d="M0 -24V24" transform="rotate(90)"/><path d="M0 -24V24" transform="rotate(135)"/></g>
   </g>
-  <text x="108" y="140" font-family="'Courier New', Courier, monospace" font-size="24" letter-spacing="6" fill="#1f3329">FIELD NOTES — NO. 05</text>
-  <line x1="108" y1="170" x2="500" y2="170" stroke="#1f3329" stroke-width="2"/>
-  <text x="94" y="556" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="206" fill="#1f3329">a corner</text>
-  <text x="94" y="762" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="150" fill="#1f3329">of your own.</text>
-  <text x="108" y="1008" font-family="'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="34" letter-spacing="6" fill="#1f3329">从零开始，搭一个只属于自己的角落</text>
-  <line x1="108" y1="1058" x2="700" y2="1058" stroke="#1f3329" stroke-width="2" opacity="0.4"/>
+  <text x="68" y="824" font-family="'Microsoft YaHei', 'Noto Sans SC', 'PingFang SC', 'Heiti SC', sans-serif" font-size="36" fill="#0b0c0d" font-weight="800" letter-spacing="1.5">从零开始，搭一个只属于你的角落</text>
+  <text x="68" y="872" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="19" fill="#0b0c0d" font-weight="700" letter-spacing="1.8" opacity="0.78">CH.01 / START WITH A BLANK FOLDER / PUBLISH WHEN READY</text>
+  <circle cx="1272" cy="480" r="362" fill="#0b0c0d"/>
+  <circle cx="1272" cy="480" r="362" fill="none" stroke="#fffaf0" stroke-width="3" opacity="0.24" stroke-dasharray="7 13"/>
+  <g transform="rotate(-3 1240 480)">
+    <rect x="1022" y="256" width="522" height="448" rx="18" fill="#ff5a1f"/>
+    <rect x="1000" y="232" width="522" height="448" rx="18" fill="#fffaf0" stroke="#0b0c0d" stroke-width="10"/>
+    <path d="M1018 232 H1504 Q1522 232 1522 250 V300 H1000 V250 Q1000 232 1018 232 Z" fill="#0b0c0d" stroke="#0b0c0d" stroke-width="8" stroke-linejoin="round"/>
+    <circle cx="1036" cy="267" r="10" fill="#ff5a1f"/>
+    <circle cx="1072" cy="267" r="10" fill="#d7ff3f"/>
+    <circle cx="1108" cy="267" r="10" fill="#52e4f0"/>
+    <text x="1154" y="276" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="22" fill="#f4f1e4" font-weight="700" letter-spacing="1">index</text>
+    <rect x="1026" y="322" width="506" height="50" fill="#f4f1e4"/>
+    <text x="1040" y="356" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="20" fill="#0b0c0d" font-weight="600" letter-spacing="0.4">https://your-name.github.io/</text>
+    <circle cx="1110" cy="444" r="66" fill="#d7ff3f" stroke="#0b0c0d" stroke-width="8"/>
+    <g transform="translate(1110 444) rotate(10)" fill="none" stroke="#0b0c0d" stroke-width="11" stroke-linecap="round"><path d="M0 -38V38" transform="rotate(0)"/><path d="M0 -38V38" transform="rotate(45)"/><path d="M0 -38V38" transform="rotate(90)"/><path d="M0 -38V38" transform="rotate(135)"/></g>
+    <rect x="1202" y="400" width="258" height="26" fill="#0b0c0d"/>
+    <rect x="1202" y="442" width="212" height="14" fill="#0b0c0d" opacity="0.45"/>
+    <rect x="1202" y="470" width="160" height="14" fill="#0b0c0d" opacity="0.28"/>
+    <rect x="1202" y="508" width="180" height="54" fill="#ff5a1f" stroke="#0b0c0d" stroke-width="6"/>
+    <text x="1228" y="545" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="34" fill="#0b0c0d" letter-spacing="1.5">PUBLISH</text>
+    <path d="M1384 515 L1400 560 L1416 543 L1436 552 L1420 526 L1437 517 Z" fill="#fffaf0" stroke="#0b0c0d" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="1030" y="592" width="118" height="40" fill="#52e4f0" stroke="#0b0c0d" stroke-width="5"/>
+    <text x="1044" y="621" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="24" fill="#0b0c0d" font-weight="700" letter-spacing="1.5">HTML</text>
+    <rect x="1162" y="592" width="98" height="40" fill="#d7ff3f" stroke="#0b0c0d" stroke-width="5"/>
+    <text x="1178" y="621" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="24" fill="#0b0c0d" font-weight="700" letter-spacing="1.5">CSS</text>
+    <rect x="1274" y="592" width="84" height="40" fill="#0b0c0d"/>
+    <text x="1292" y="621" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="24" fill="#f4f1e4" font-weight="700" letter-spacing="1.5">JS</text>
+    <g stroke="#0b0c0d" stroke-width="8" stroke-linecap="square" opacity="0.22">
+      <line x1="1030" y1="652" x2="1468" y2="652"/>
+    </g>
+    <circle cx="1452" cy="682" r="44" fill="#ff5a1f" stroke="#0b0c0d" stroke-width="7"/>
+    <g transform="translate(1452 682) rotate(12)" fill="none" stroke="#0b0c0d" stroke-width="8" stroke-linecap="round"><path d="M0 -27V27" transform="rotate(0)"/><path d="M0 -27V27" transform="rotate(45)"/><path d="M0 -27V27" transform="rotate(90)"/><path d="M0 -27V27" transform="rotate(135)"/></g>
+  </g>
+  <g transform="rotate(8 1468 260)">
+    <rect x="1340" y="220" width="250" height="70" fill="#d7ff3f" stroke="#0b0c0d" stroke-width="8"/>
+    <text x="1362" y="270" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="40" fill="#0b0c0d" letter-spacing="1">HELLO WORLD</text>
+  </g>
+  <g transform="rotate(-7 1300 762)">
+    <rect x="1168" y="726" width="278" height="70" fill="#ff5a1f" stroke="#0b0c0d" stroke-width="8"/>
+    <text x="1192" y="776" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="54" fill="#0b0c0d" letter-spacing="1">SHIP IT.</text>
+  </g>
+  <rect x="0" y="908" width="1600" height="92" fill="#0b0c0d"/>
+<text x="42" y="974.24" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="48" fill="#d7ff3f" letter-spacing="2">HELLO, WORLD // HELLO, WORLD // START SMALL // SHIP IT ANYWAY // HELLO, WORLD // CH.01 // YOU ARE ON AIR</text>
 </svg>

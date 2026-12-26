@@ -26,6 +26,7 @@ function sectionHead({ index, title, en, moreHref, moreLabel = '全部文章' })
 
 function pageHero({ eyebrow, title, en, lead, meta = '' }) {
   return `<header class="page-hero wrap">
+    <span class="page-hero-ghost" aria-hidden="true">${escapeHtml(en)}</span>
     <div class="page-hero-top">
       <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>${escapeHtml(eyebrow)}</span>
       <span class="page-hero-en" aria-hidden="true">${escapeHtml(en)}</span>
@@ -83,22 +84,25 @@ export function renderHome(ctx) {
   const totalWords = posts.reduce((total, post) => total + (post.stats?.words || 0), 0);
   const updated = posts[0]?.date.short || '';
 
-  const hero = `<section class="hero wrap">
+  const hero = `<section class="hero wrap" aria-labelledby="hero-title">
+    <span class="hero-ghost" aria-hidden="true">SIGNAL<br>ZERO</span>
+    <span class="hero-sticker hero-sticker--a" aria-hidden="true">CH.07<br>ON AIR</span>
+    <span class="hero-sticker hero-sticker--b" aria-hidden="true">KEEP<br>IT LOUD</span>
     <div class="hero-top">
       <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>${escapeHtml(site.tagline)}</span>
-      <span class="hero-edition" aria-hidden="true">EST. ${escapeHtml(String(yearFromDate(posts[0]?.date.raw) || ctx.year))} — FIELD NOTES</span>
+      <span class="hero-edition" aria-hidden="true">NEW ERIDU // STREET FIELD NOTES · VOL. ${escapeHtml(String(yearFromDate(posts[0]?.date.raw) || ctx.year))}</span>
     </div>
     <div class="hero-body">
-      <h1 class="hero-title">
+      <h1 class="hero-title" id="hero-title">
         <span class="hero-line">把日子写成</span>
         <span class="hero-line">可以<span class="hero-accent">重读</span>的</span>
-        <span class="hero-line">句子。</span>
+        <span class="hero-line hero-line--last">句子<span class="hero-period">。</span></span>
       </h1>
-      <span class="hero-vertical" aria-hidden="true">FIELD NOTES — FROM A QUIET CORNER</span>
-      <div class="hero-ornament" aria-hidden="true">${asterisk('hero-star')}</div>
+      <span class="hero-vertical" aria-hidden="true">HOLLOW FIELD NOTES — LIVE FROM NEW ERIDU — EST. ${escapeHtml(String(yearFromDate(posts[0]?.date.raw) || ctx.year))}</span>
+      <div class="hero-ornament" aria-hidden="true">${asterisk('hero-star')}<span class="hero-ornament-no">07</span></div>
     </div>
     <div class="hero-foot">
-      <p class="hero-lead">这里没有算法和热搜，只有一些关于代码、书与日常的诚实记录。愿你在这一页停留片刻，像翻开一本旧笔记本，慢慢读，也慢慢想。</p>
+      <p class="hero-lead">这里没有算法和热搜，只有关于代码、书与日常的诚实记录。把频道调慢一点，在城市的噪音里，留一块认真写字的地方。</p>
       <div class="hero-aside">
         <div class="hero-actions">
           <a class="button button-solid" href="#latest">开始阅读 ${icon('arrow-down')}</a>
@@ -115,7 +119,7 @@ export function renderHome(ctx) {
     const featuredMarkup = `<article class="featured" data-reveal>
       <a class="featured-art" href="${escapeHtml(featured.url)}" tabindex="-1" aria-hidden="true">
         ${cover
-    ? `<img src="${escapeHtml(cover)}" alt="" width="1600" height="1200" loading="eager" decoding="async">`
+    ? `<img src="${escapeHtml(cover)}" alt="" width="1600" height="1000" loading="eager" decoding="async">`
     : `<span class="cover-placeholder">${asterisk('placeholder-star')}</span>`}
         <span class="featured-tag">${escapeHtml(featured.category)}</span>
       </a>
@@ -137,7 +141,7 @@ export function renderHome(ctx) {
 
   const latest = `<section class="latest section wrap" id="latest" aria-labelledby="latest-heading">
     <div class="section-head-wrap" id="latest-heading">
-      ${sectionHead({ index: '01', title: '最新文章', en: 'Fresh from the notebook', moreHref: archive, moreLabel: '全部文章' })}
+      ${sectionHead({ index: '01', title: '最新文章', en: 'FRESH SIGNAL // LATEST DROP', moreHref: archive, moreLabel: '全部文章' })}
     </div>
     ${latestBody}
   </section>`;
@@ -145,15 +149,16 @@ export function renderHome(ctx) {
   const interlude = `<section class="interlude" aria-label="写在页间">
     <div class="wrap interlude-inner" data-reveal>
       <span class="interlude-ornament" aria-hidden="true">${asterisk('interlude-star')}</span>
+      <span class="interlude-kicker" aria-hidden="true">// INTERMISSION — 频道间歇</span>
       <p class="interlude-text">在喧闹的世界里，<br>留一块安静的地方，<em>认真说话。</em></p>
-      <p class="interlude-en" aria-hidden="true">A quiet corner, kept on purpose.</p>
+      <p class="interlude-en" aria-hidden="true">TUNE OUT THE NOISE. KEEP THE SIGNAL.</p>
     </div>
   </section>`;
 
   const tagCloud = ctx.tags?.length
     ? `<section class="home-tags section wrap" aria-labelledby="home-tags-heading">
         <div id="home-tags-heading">
-          ${sectionHead({ index: '02', title: '标签索引', en: 'A map of little things', moreHref: tagsUrl, moreLabel: '全部标签' })}
+          ${sectionHead({ index: '02', title: '标签索引', en: 'SCAN THE FREQUENCIES', moreHref: tagsUrl, moreLabel: '全部标签' })}
         </div>
         <div class="tag-cloud">
           ${ctx.tags.map((tag) => `<a class="tag-cloud-item" href="${escapeHtml(ctx.tagHref(tag))}" data-reveal><span class="tag-hash" aria-hidden="true">#</span>${escapeHtml(tag.name)}<sup>${tag.count}</sup></a>`).join('')}
@@ -241,7 +246,8 @@ export function renderPost(ctx, post, { newer = null, older = null } = {}) {
       </div>
     </header>
     ${cover ? `<figure class="post-cover" data-reveal>
-      <img src="${escapeHtml(cover)}" alt="${escapeHtml(post.coverAlt || `${post.title} 封面插画`)}" width="1600" height="800" decoding="async">
+      <img src="${escapeHtml(cover)}" alt="${escapeHtml(post.coverAlt || `${post.title} 封面插画`)}" width="1600" height="1000" decoding="async">
+      <figcaption class="cover-caption" aria-hidden="true"><span>FIELD ART / ${escapeHtml(post.category)}</span><span>FILE // ${escapeHtml(post.date.compact)}</span></figcaption>
     </figure>` : ''}
     <div class="post-grid${hasToc ? ' has-toc' : ''}">
       <div class="article-wrap">
@@ -249,9 +255,9 @@ export function renderPost(ctx, post, { newer = null, older = null } = {}) {
         <div class="prose">${post.html}</div>
         <footer class="post-footer">
           <div class="post-end" aria-hidden="true">${asterisk('post-end-star')}</div>
-          <p class="post-end-note">感谢你读到这里。</p>
+          <p class="post-end-note"><span aria-hidden="true">// END OF SIGNAL //</span> 感谢你读到这里。</p>
           <div class="post-footer-tags">
-            <span class="kicker">Topics</span>
+            <span class="kicker">FILE INDEX // 主题</span>
             ${tagLinks(post, ctx, 'post-tags')}
           </div>
         </footer>
@@ -395,6 +401,7 @@ export function renderTag(ctx, tag) {
 export function renderPage(ctx, page) {
   const hasToc = page.toc && page.toc.length >= 2;
   const header = `<header class="page-hero wrap">
+    <span class="page-hero-ghost" aria-hidden="true">${escapeHtml(page.eyebrowEn || 'ABOUT THIS CORNER')}</span>
     <div class="page-hero-top">
       <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>${escapeHtml(page.eyebrow || '关于')}</span>
       <span class="page-hero-en" aria-hidden="true">${escapeHtml(page.eyebrowEn || 'ABOUT THIS CORNER')}</span>
@@ -439,12 +446,12 @@ export function render404(ctx) {
   const home = withBase(ctx.basePath, '/');
   const archive = withBase(ctx.basePath, '/archive/');
   const body = `<section class="not-found wrap">
-    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>LOST PAGE · 404</p>
+    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>LOST SIGNAL // 404</p>
     <div class="not-found-code" aria-hidden="true">
       <span>4</span><span class="not-found-star">${asterisk('not-found-star-svg')}</span><span>4</span>
     </div>
-    <h1>这一页，走丢了。</h1>
-    <p class="not-found-text">它可能被移走、改了名字，或者从未来得及写下。<br>不妨回到首页，或者去归档里随便翻翻。</p>
+    <h1>信号在这里断了。</h1>
+    <p class="not-found-text">这一页可能被移走、改了名字，或者从未来得及写下。<br>把频道重新调回首页，或者去归档里随便翻翻。</p>
     <div class="not-found-actions">
       <a class="button button-solid" href="${escapeHtml(home)}">回到首页 ${icon('arrow-right')}</a>
       <a class="quiet-link" href="${escapeHtml(archive)}">翻翻全部文章 ${icon('arrow-right')}</a>

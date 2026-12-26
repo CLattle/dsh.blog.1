@@ -40,15 +40,15 @@ export function asterisk(className = 'asterisk') {
   for (let i = 0; i < 8; i += 1) {
     spokes += `<path d="M50 5V42" transform="rotate(${i * 45} 50 50)"/>`;
   }
-  return `<svg class="${className}" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" aria-hidden="true" focusable="false">${spokes}</svg>`;
+  return `<svg class="asterisk ${className}" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" aria-hidden="true" focusable="false">${spokes}</svg>`;
 }
 
 export function postMeta(post) {
   return `<div class="post-meta">
     <span class="post-cat">${escapeHtml(post.category)}</span>
-    <span class="meta-sep" aria-hidden="true">/</span>
+    <span class="meta-sep" aria-hidden="true">//</span>
     <time datetime="${post.date.iso}">${post.date.short}</time>
-    <span class="meta-sep" aria-hidden="true">/</span>
+    <span class="meta-sep" aria-hidden="true">//</span>
     <span>${post.stats.minutes} 分钟阅读</span>
   </div>`;
 }
@@ -82,15 +82,18 @@ function header(ctx) {
   const { site, basePath } = ctx;
   const home = withBase(basePath, '/');
   const archive = withBase(basePath, '/archive/');
+  const signalSet = `<span class="signal-set"><b>HOLLOW//SIGNAL</b><i aria-hidden="true">✦</i><span>新艾利都街头频道</span><i aria-hidden="true">✦</i><span>CODE / BOOKS / DAILY LIFE</span><i aria-hidden="true">✦</i><span>CH.07 · 信号在线</span><i aria-hidden="true">✦</i></span>`;
   const nav = navItems(ctx).map((item) => {
     const active = ctx.nav === item.key;
     return `<a href="${escapeHtml(item.href)}"${active ? ' aria-current="page"' : ''}>${escapeHtml(item.label)}</a>`;
   }).join('');
   return `<header class="site-header">
+    <div class="signal-bar" aria-hidden="true"><div class="signal-track">${signalSet}${signalSet}</div></div>
     <div class="site-header-inner wrap">
       <a class="brand" href="${escapeHtml(home)}" aria-label="${escapeHtml(site.title)} 首页">
         <span class="brand-mark" aria-hidden="true">${asterisk('brand-star')}</span>
         <span class="brand-name">${escapeHtml(site.title)}<span class="brand-dot">.</span></span>
+        <span class="brand-sub" aria-hidden="true"><span>HOLLOW</span><span>SIGNAL</span></span>
       </a>
       <nav class="site-nav" id="site-nav" aria-label="主导航">${nav}</nav>
       <div class="header-tools">
@@ -135,11 +138,11 @@ function footer(ctx) {
       </div>
       <div class="footer-grid">
         <div class="footer-col footer-about">
-          <p class="footer-kicker">关于这块自留地</p>
+          <p class="footer-kicker">// 关于这条频道</p>
           <p>${escapeHtml(site.description)}</p>
         </div>
         <div class="footer-col">
-          <p class="footer-kicker">四处看看</p>
+          <p class="footer-kicker">// 频道切换</p>
           <ul>
             <li><a href="${escapeHtml(home)}">首页 ${icon('arrow-right')}</a></li>
             <li><a href="${escapeHtml(archive)}">全部文章 ${icon('arrow-right')}</a></li>
@@ -148,13 +151,13 @@ function footer(ctx) {
           </ul>
         </div>
         <div class="footer-col">
-          <p class="footer-kicker">保持联系</p>
+          <p class="footer-kicker">// 保持在线</p>
           <ul>${links}</ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span>© ${ctx.year} ${escapeHtml(site.author)} · 字句归作者所有</span>
-        <span class="footer-made">手写 HTML、CSS 与 JavaScript <span class="footer-dot">·</span> 无跟踪、无广告</span>
+        <span class="footer-made">HAND-CODED WITH HTML / CSS / JS <span class="footer-dot">·</span> 无跟踪 / 无广告</span>
       </div>
     </div>
   </footer>`;
@@ -172,7 +175,7 @@ function searchDialog(ctx) {
         <button type="button" class="search-close" data-search-close aria-label="关闭搜索">${icon('close')}<kbd>Esc</kbd></button>
       </div>
       <div class="search-body">
-        <p class="search-status" id="search-status" role="status" aria-live="polite">输入关键词，在旧笔记里翻一翻。</p>
+        <p class="search-status" id="search-status" role="status" aria-live="polite">输入关键词，检索频道归档。</p>
         <ul class="search-results" id="search-results"></ul>
       </div>
       <div class="search-foot">
@@ -218,7 +221,7 @@ export function layout(ctx, options) {
   <meta name="author" content="${escapeHtml(site.author)}">
   <meta name="generator" content="dsh.blog static site generator">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f3eee3">
+  <meta name="theme-color" content="#0d0e10">
   <link rel="canonical" href="${escapeHtml(canonical)}">
   <link rel="icon" type="image/svg+xml" href="${escapeHtml(iconHref)}">
   <link rel="manifest" href="${escapeHtml(manifestHref)}">

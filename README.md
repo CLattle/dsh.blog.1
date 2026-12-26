@@ -2,7 +2,9 @@
 
 > 记录代码、思考与生活。
 
-一个纯静态、零运行时依赖的个人博客：手写主题、Markdown 写作、本地搜索、深色模式、RSS 订阅，推到 GitHub 后由 GitHub Pages 免费发布。
+一个纯静态、零运行时依赖的个人博客：原创「都市街头信号」主题、Markdown 写作、本地搜索、深色 / 浅色模式、RSS 订阅，推到 GitHub 后由 GitHub Pages 免费发布。
+
+主题灵感来自都市街头海报、贴纸与游戏 HUD 的视觉语言：粗黑标题、奶油纸底、信号橙、荧光酸橙、硬阴影、跑马灯和贯穿全站的八芒星信号标记。所有图形、封面与贴纸都是本仓库的原创 SVG，不使用任何游戏素材或官方标志。
 
 没有数据库，没有服务器，没有第三方付费服务；构建和预览只需要 Node.js 20 及以上版本。
 
@@ -35,7 +37,7 @@ npm run dev
 │  └─ pages/               独立页面，如 about.md → /about/
 ├─ public/                 原样复制到 dist/ 的静态资源
 │  ├─ images/covers/       封面插画（SVG）
-│  ├─ fonts/               自托管字体 Instrument Serif 及 OFL 许可
+│  ├─ fonts/               自托管字体 Anton（标题）及 OFL 许可
 │  └─ favicon.svg、images/og-cover.svg
 ├─ src/
 │  ├─ lib/                 生成器：front matter、Markdown、模板、RSS/sitemap
@@ -138,8 +140,9 @@ draft: true        # true 不发布；准备发布时改为 false
 
 ## 站点内置的小细节
 
-- 响应式布局，手机、平板、桌面各有一套排版；尊重 `prefers-reduced-motion`（减少动效）。
+- 响应式布局，手机、平板、桌面各有一套排版；顶部信号跑马灯、旋转星标等装饰动效会遵循 `prefers-reduced-motion`（减少动效）自动关闭。
 - 浅色 / 深色主题，选择保存在浏览器 `localStorage`（键名 `clattle-theme`）；未手动选择时跟随系统。
+- 「Hollow Signal」街头视觉：斜切大标题、荧光高亮、贴纸叠层、编号文章列表、封面插画与原创社交卡片；页面只加载自托管字体，不请求任何第三方资源。
 - `Ctrl+K` / `⌘K` 唤起搜索：输入多个关键词按「且」匹配，支持上下键选择、`Enter` 打开，结果中高亮关键词；无结果时有提示。
 - 文章页有固定侧栏目录（小屏折叠进正文上方），滚动时高亮当前小节。
 - 每篇文章显示字数与预计阅读时长；自动生成上一篇 / 下一篇、相关标签、RSS、`sitemap.xml`、`robots.txt`、Open Graph 与 Twitter 分享卡片。
@@ -147,6 +150,6 @@ draft: true        # true 不发布；准备发布时改为 false
 
 ## 许可与致谢
 
-- 字体 [Instrument Serif](https://github.com/Instrument/instrument-serif)（Rodrigo Fuenzalida）使用 SIL Open Font License 1.1，许可全文见 `public/fonts/instrument-serif/OFL-LICENSE.txt`。
+- 字体 [Anton](https://fonts.google.com/specimen/Anton)（The Anton Project Authors）使用 SIL Open Font License 1.1，许可全文见 `public/fonts/anton/LICENSE.txt`。
 - Markdown 解析器 [marked](https://github.com/markedjs/marked) 使用 MIT 许可，文件位于 `src/vendor/marked/marked.esm.js`，许可见同目录 `LICENSE`。
-- 主题、生成器与示例文章为本仓库原创。
+- 「Hollow Signal」主题、封面与社交卡片插画、生成器及示例文章为本仓库原创；视觉风格参考都市街头海报与潮流游戏界面，但未使用其素材、角色或标志。

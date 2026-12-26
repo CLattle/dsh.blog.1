@@ -1,30 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-label="一轮浅色圆月与摊开的书页组成的封面">
-  <defs>
-    <pattern id="lines" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M0 24H24" stroke="#1b2b29" stroke-width="1.4" opacity="0.18"/>
-    </pattern>
-  </defs>
-  <rect width="1600" height="1200" fill="#b9cbc5"/>
-  <rect x="58" y="58" width="1484" height="1084" fill="none" stroke="#1b2b29" stroke-width="2" opacity="0.55"/>
-  <rect x="600" y="110" width="930" height="760" fill="url(#lines)"/>
-  <circle cx="1128" cy="480" r="330" fill="#f1ead9"/>
-  <circle cx="1128" cy="480" r="330" fill="none" stroke="#1b2b29" stroke-width="2" opacity="0.35"/>
-  <g stroke="#1b2b29" stroke-width="5" stroke-linejoin="round">
-    <path d="M1068 598Q 962 552 822 590V856Q 962 818 1068 862Z" fill="#f5efe2"/>
-    <path d="M1068 598Q 1174 552 1314 590V856Q 1174 818 1068 862Z" fill="#f5efe2"/>
-    <path d="M1068 598V862" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="米白与萤光绿海报：一本摊开的书、橙色圆徽与“READ SLOWLY”大字">
+  <title>米白与萤光绿海报：一本摊开的书、橙色圆徽与“READ SLOWLY”大字</title>
+  <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="3.1" fill="#ff5a1f"/></pattern></defs>
+<rect width="1600" height="1000" fill="#f4f1e4"/>
+  <rect x="0" y="0" width="1600" height="14" fill="#0b0c0d"/>
+  <rect x="920" y="118" width="650" height="720" fill="url(#dots)" opacity="0.55"/>
+  <path d="M66 226h22M77 215v22M905 170h20M915 160v20M920 858h20M930 848v20" stroke="#0b0c0d" stroke-width="4" fill="none"/>
+  <polygon points="907.7,102.8 910.1,136.8 937.0,115.8 922.1,146.5 955.9,141.8 927.6,160.9 959.2,173.7 925.2,176.1 946.2,203.0 915.5,188.1 920.2,221.9 901.1,193.6 888.3,225.2 885.9,191.2 859.0,212.2 873.9,181.5 840.1,186.2 868.4,167.1 836.8,154.3 870.8,151.9 849.8,125.0 880.5,139.9 875.8,106.1 894.9,134.4" fill="#52e4f0" stroke="#0b0c0d" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="68" y="62" width="304" height="44" fill="#0b0c0d"/>
+<text x="82" y="92.8" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="24" fill="#d7ff3f" font-weight="700" letter-spacing="2.2">HOLLOW // SIGNAL</text>
+  <text x="1532" y="94" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="22" fill="#0b0c0d" font-weight="700" letter-spacing="2.4" text-anchor="end">FIELD NOTES — NO. 02</text>
+  <line x1="68" y1="126" x2="1532" y2="126" stroke="#0b0c0d" stroke-width="2" opacity="0.35"/>
+  <g transform="rotate(-2 360 380)">
+    <rect x="58" y="256" width="700" height="238" fill="#0b0c0d"/>
+    <rect x="46" y="242" width="700" height="238" fill="#ff5a1f" stroke="#0b0c0d" stroke-width="7"/>
+    <text x="80" y="414" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="234" fill="#0b0c0d" letter-spacing="-1">READ</text>
+    <g transform="translate(636 360) rotate(8)" fill="none" stroke="#0b0c0d" stroke-width="15" stroke-linecap="round"><path d="M0 -58V58" transform="rotate(0)"/><path d="M0 -58V58" transform="rotate(45)"/><path d="M0 -58V58" transform="rotate(90)"/><path d="M0 -58V58" transform="rotate(135)"/></g>
   </g>
-  <g stroke="#1b2b29" stroke-width="3" opacity="0.45" fill="none" stroke-linecap="round">
-    <path d="M882 630Q 958 606 1026 634M882 674Q 958 650 1026 678M882 718Q 958 694 1026 722M882 762Q 958 738 1026 766"/>
-    <path d="M1112 634Q 1180 606 1254 630M1112 678Q 1180 650 1254 674M1112 722Q 1180 694 1254 718M1112 766Q 1180 738 1254 762"/>
+  <text x="58" y="690" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="224" fill="#0b0c0d" letter-spacing="-2">SLOWLY</text>
+  <rect x="742" y="650" width="38" height="38" fill="#ff5a1f"/>
+  <line x1="58" y1="716" x2="906" y2="716" stroke="#ff5a1f" stroke-width="10"/>
+  <g transform="rotate(4 846 560)">
+    <rect x="760" y="536" width="176" height="56" fill="#52e4f0" stroke="#0b0c0d" stroke-width="5"/>
+    <text x="778" y="574" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="30" fill="#0b0c0d" font-weight="700" letter-spacing="1.5">NO SKIM</text>
   </g>
-  <path d="M1180 570H1212L1212 772L1196 750L1180 772Z" fill="#b95533"/>
-  <circle cx="1382" cy="866" r="68" fill="none" stroke="#1b2b29" stroke-width="2.4" opacity="0.7"/>
-  <circle cx="1382" cy="866" r="48" fill="#b95533"/>
-  <text x="108" y="140" font-family="'Courier New', Courier, monospace" font-size="24" letter-spacing="6" fill="#1b2b29">FIELD NOTES — NO. 02</text>
-  <line x1="108" y1="170" x2="500" y2="170" stroke="#1b2b29" stroke-width="2"/>
-  <text x="94" y="566" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="252" fill="#1b2b29">read</text>
-  <text x="94" y="800" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="252" fill="#1b2b29">slowly.</text>
-  <text x="108" y="1010" font-family="'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="34" letter-spacing="8" fill="#1b2b29">慢一点，才看得见</text>
-  <line x1="108" y1="1062" x2="650" y2="1062" stroke="#1b2b29" stroke-width="2" opacity="0.4"/>
+  <text x="68" y="798" font-family="'Microsoft YaHei', 'Noto Sans SC', 'PingFang SC', 'Heiti SC', sans-serif" font-size="38" fill="#0b0c0d" font-weight="800" letter-spacing="1.5">慢读，是在替自己留住细节</text>
+  <text x="68" y="848" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="20" fill="#0b0c0d" font-weight="700" letter-spacing="2" opacity="0.72">CH.04 / TURN THE PAGE / READ IT TWICE</text>
+  <g><rect x="1330" y="812" width="4" height="58" fill="#0b0c0d"/><rect x="1336" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1341" y="812" width="5" height="58" fill="#0b0c0d"/><rect x="1348" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1352" y="812" width="3" height="58" fill="#0b0c0d"/><rect x="1358" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1362" y="812" width="6" height="58" fill="#0b0c0d"/><rect x="1370" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1376" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1380" y="812" width="4" height="58" fill="#0b0c0d"/><rect x="1387" y="812" width="3" height="58" fill="#0b0c0d"/><rect x="1392" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1396" y="812" width="5" height="58" fill="#0b0c0d"/><rect x="1404" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1408" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1412" y="812" width="3" height="58" fill="#0b0c0d"/><rect x="1418" y="812" width="6" height="58" fill="#0b0c0d"/><rect x="1426" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1430" y="812" width="3" height="58" fill="#0b0c0d"/><rect x="1437" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1441" y="812" width="4" height="58" fill="#0b0c0d"/><rect x="1448" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1452" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1456" y="812" width="5" height="58" fill="#0b0c0d"/><rect x="1464" y="812" width="3" height="58" fill="#0b0c0d"/><rect x="1469" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1473" y="812" width="4" height="58" fill="#0b0c0d"/><rect x="1479" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1483" y="812" width="4" height="58" fill="#0b0c0d"/><rect x="1489" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1494" y="812" width="5" height="58" fill="#0b0c0d"/><rect x="1501" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1505" y="812" width="3" height="58" fill="#0b0c0d"/><rect x="1511" y="812" width="2" height="58" fill="#0b0c0d"/><rect x="1515" y="812" width="6" height="58" fill="#0b0c0d"/><rect x="1523" y="812" width="2" height="58" fill="#0b0c0d"/></g>
+  <g transform="rotate(-4 1250 540)">
+    <polygon points="978,337 1250,287 1250,770 978,822" fill="#0b0c0d" transform="translate(20 20)"/>
+    <polygon points="1510,337 1250,287 1250,770 1510,822" fill="#0b0c0d" transform="translate(20 20)"/>
+    <polygon points="978,337 1250,287 1250,770 978,822" fill="#fffaf0" stroke="#0b0c0d" stroke-width="10" stroke-linejoin="round"/>
+    <polygon points="1510,337 1250,287 1250,770 1510,822" fill="#d7ff3f" stroke="#0b0c0d" stroke-width="10" stroke-linejoin="round"/>
+    <line x1="1250" y1="287" x2="1250" y2="770" stroke="#0b0c0d" stroke-width="10"/>
+    <text x="1012" y="412" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="21" fill="#0b0c0d" font-weight="700" letter-spacing="2">CH.02 / NOTES</text>
+    <g stroke="#0b0c0d" stroke-width="14" stroke-linecap="square">
+      <line x1="1012" y1="452" x2="1206" y2="424"/>
+      <line x1="1012" y1="492" x2="1180" y2="468"/>
+      <line x1="1012" y1="532" x2="1204" y2="506"/>
+    </g>
+    <text x="1004" y="690" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="186" fill="#ff5a1f">“</text>
+    <g stroke="#0b0c0d" stroke-width="10" stroke-linecap="square" opacity="0.45">
+      <line x1="1012" y1="724" x2="1190" y2="692"/>
+      <line x1="1012" y1="756" x2="1148" y2="732"/>
+    </g>
+    <path d="M1432 321 L1498 333 L1492 478 L1464 452 L1434 468 Z" fill="#ff5a1f" stroke="#0b0c0d" stroke-width="7" stroke-linejoin="round"/>
+    <circle cx="1372" cy="548" r="104" fill="#ff5a1f" stroke="#0b0c0d" stroke-width="9"/>
+    <g transform="translate(1372 548) rotate(0)" fill="none" stroke="#0b0c0d" stroke-width="15" stroke-linecap="round"><path d="M0 -62V62" transform="rotate(0)"/><path d="M0 -62V62" transform="rotate(45)"/><path d="M0 -62V62" transform="rotate(90)"/><path d="M0 -62V62" transform="rotate(135)"/></g>
+    <g stroke="#0b0c0d" stroke-width="12" stroke-linecap="square">
+      <line x1="1266" y1="676" x2="1482" y2="707"/>
+      <line x1="1266" y1="712" x2="1444" y2="736"/>
+      <line x1="1266" y1="748" x2="1388" y2="765"/>
+    </g>
+    <circle cx="1492" cy="392" r="23" fill="#52e4f0" stroke="#0b0c0d" stroke-width="6"/>
+  </g>
+  <rect x="0" y="900" width="1600" height="100" fill="#0b0c0d"/>
+<text x="42" y="972" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="48" fill="#d7ff3f" letter-spacing="2">STAY CURIOUS // READ SLOW // STAY CURIOUS // TURN THE PAGE // HOLLOW SIGNAL // CH.04 // READ SLOW</text>
 </svg>

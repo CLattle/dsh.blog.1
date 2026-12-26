@@ -29,7 +29,7 @@
       try { localStorage.setItem(THEME_KEY, theme); } catch (error) { /* private mode */ }
     }
     var meta = $('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#171612' : '#f3eee3');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#0d0e10' : '#ff5a1f');
     if (themeToggle) {
       var label = theme === 'dark' ? '切换到浅色模式' : '切换到深色模式';
       themeToggle.setAttribute('aria-label', label);
@@ -368,7 +368,7 @@
     };
 
     var showRecent = function () {
-      setStatus('最近写下的几篇。');
+      setStatus('最近的频道记录。');
       setResults(searchData.slice(0, 6).map(function (item) {
         return { item: item, snippet: item.summary || '' };
       }), [], '');
@@ -429,7 +429,7 @@
       resultsEl.textContent = '';
       currentResults = [];
       activeIndex = -1;
-      setStatus('输入关键词，在旧笔记里翻一翻。');
+      setStatus('输入关键词，检索频道归档。');
       try {
         if (typeof dialog.showModal === 'function') {
           if (!dialog.open) dialog.showModal();
