@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-label="一轮浅色圆月与摊开的书页组成的封面">
+  <defs>
+    <pattern id="lines" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24H24" stroke="#1b2b29" stroke-width="1.4" opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1200" fill="#b9cbc5"/>
+  <rect x="58" y="58" width="1484" height="1084" fill="none" stroke="#1b2b29" stroke-width="2" opacity="0.55"/>
+  <rect x="600" y="110" width="930" height="760" fill="url(#lines)"/>
+  <circle cx="1128" cy="480" r="330" fill="#f1ead9"/>
+  <circle cx="1128" cy="480" r="330" fill="none" stroke="#1b2b29" stroke-width="2" opacity="0.35"/>
+  <g stroke="#1b2b29" stroke-width="5" stroke-linejoin="round">
+    <path d="M1068 598Q 962 552 822 590V856Q 962 818 1068 862Z" fill="#f5efe2"/>
+    <path d="M1068 598Q 1174 552 1314 590V856Q 1174 818 1068 862Z" fill="#f5efe2"/>
+    <path d="M1068 598V862" fill="none"/>
+  </g>
+  <g stroke="#1b2b29" stroke-width="3" opacity="0.45" fill="none" stroke-linecap="round">
+    <path d="M882 630Q 958 606 1026 634M882 674Q 958 650 1026 678M882 718Q 958 694 1026 722M882 762Q 958 738 1026 766"/>
+    <path d="M1112 634Q 1180 606 1254 630M1112 678Q 1180 650 1254 674M1112 722Q 1180 694 1254 718M1112 766Q 1180 738 1254 762"/>
+  </g>
+  <path d="M1180 570H1212L1212 772L1196 750L1180 772Z" fill="#b95533"/>
+  <circle cx="1382" cy="866" r="68" fill="none" stroke="#1b2b29" stroke-width="2.4" opacity="0.7"/>
+  <circle cx="1382" cy="866" r="48" fill="#b95533"/>
+  <text x="108" y="140" font-family="'Courier New', Courier, monospace" font-size="24" letter-spacing="6" fill="#1b2b29">FIELD NOTES — NO. 02</text>
+  <line x1="108" y1="170" x2="500" y2="170" stroke="#1b2b29" stroke-width="2"/>
+  <text x="94" y="566" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="252" fill="#1b2b29">read</text>
+  <text x="94" y="800" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="252" fill="#1b2b29">slowly.</text>
+  <text x="108" y="1010" font-family="'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="34" letter-spacing="8" fill="#1b2b29">慢一点，才看得见</text>
+  <line x1="108" y1="1062" x2="650" y2="1062" stroke="#1b2b29" stroke-width="2" opacity="0.4"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-label="暖粉色底上的一轮圆日、一只杯子和袅袅热气">
+  <defs>
+    <pattern id="grain" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.6" fill="#2a231f" opacity="0.15"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1200" fill="#d9b8a8"/>
+  <rect x="600" y="120" width="870" height="470" fill="url(#grain)"/>
+  <rect x="58" y="58" width="1484" height="1084" fill="none" stroke="#2a231f" stroke-width="2" opacity="0.55"/>
+  <circle cx="1120" cy="502" r="288" fill="#f3e8d8"/>
+  <g fill="none" stroke="#2a231f" stroke-width="2" opacity="0.45">
+    <circle cx="1120" cy="502" r="330"/>
+    <circle cx="1120" cy="502" r="238"/>
+  </g>
+  <line x1="640" y1="900" x2="1530" y2="900" stroke="#2a231f" stroke-width="4"/>
+  <ellipse cx="1088" cy="902" rx="196" ry="26" fill="#2a231f"/>
+  <path d="M982 640H1184V760A104 104 0 0 1 1080 864H1086A104 104 0 0 1 982 760Z" fill="#2a231f" transform="translate(0 0)"/>
+  <path d="M1184 674h38a62 62 0 0 1 0 124h-38" fill="none" stroke="#2a231f" stroke-width="22"/>
+  <path d="M1034 584c-30-34 30-56 0-96M1090 572c-30-34 30-56 0-96M1146 584c-30-34 30-56 0-96" fill="none" stroke="#2a231f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1000 712h170" stroke="#f3e8d8" stroke-width="4" opacity="0.4"/>
+  <g transform="translate(1400 258)" stroke="#2a231f" stroke-width="2.2" stroke-linecap="round" fill="none">
+    <path d="M0-62V62M-62 0H62M-44-44 44 44M44-44-44 44"/>
+  </g>
+  <text x="108" y="140" font-family="'Courier New', Courier, monospace" font-size="24" letter-spacing="6" fill="#2a231f">FIELD NOTES — NO. 04</text>
+  <line x1="108" y1="170" x2="500" y2="170" stroke="#2a231f" stroke-width="2"/>
+  <text x="94" y="574" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="168" fill="#2a231f">an afternoon</text>
+  <text x="94" y="770" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="168" fill="#2a231f">well spent.</text>
+  <text x="108" y="1008" font-family="'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="34" letter-spacing="6" fill="#2a231f">一个下午，和自己好好相处</text>
+  <line x1="108" y1="1058" x2="700" y2="1058" stroke="#2a231f" stroke-width="2" opacity="0.4"/>
+</svg>

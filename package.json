@@ -1,0 +1,17 @@
+{
+  "name": "clattle-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Clattle 的个人博客：一个零运行时依赖的静态博客生成器与手写主题。",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs --watch",
+    "preview": "node scripts/serve.mjs",
+    "new": "node scripts/new-post.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-label="深色底上用不同颜色的代码行构成的封面">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#efe6d2" stroke-width="1" opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1200" fill="#1d201d"/>
+  <rect width="1600" height="1200" fill="url(#grid)"/>
+  <rect x="58" y="58" width="1484" height="1084" fill="none" stroke="#efe6d2" stroke-width="2" opacity="0.35"/>
+  <g transform="translate(1010 0)">
+    <line x1="0" y1="200" x2="0" y2="1000" stroke="#efe6d2" stroke-width="1.5" opacity="0.25"/>
+    <g font-family="'Courier New', Courier, monospace" font-size="21" fill="#efe6d2" opacity="0.55">
+      <text x="-62" y="330">01</text>
+      <text x="-62" y="418">02</text>
+      <text x="-62" y="506">03</text>
+      <text x="-62" y="594">04</text>
+      <text x="-62" y="682">05</text>
+      <text x="-62" y="770">06</text>
+      <text x="-62" y="858">07</text>
+      <text x="-62" y="946">08</text>
+    </g>
+    <g stroke-width="34" stroke-linecap="round">
+      <line x1="24" y1="322" x2="330" y2="322" stroke="#e48450"/>
+      <line x1="24" y1="410" x2="210" y2="410" stroke="#a9b9a4"/>
+      <line x1="74" y1="498" x2="440" y2="498" stroke="#efe6d2"/>
+      <line x1="74" y1="586" x2="300" y2="586" stroke="#e48450"/>
+      <line x1="74" y1="674" x2="376" y2="674" stroke="#a9b9a4"/>
+      <line x1="124" y1="762" x2="470" y2="762" stroke="#efe6d2"/>
+      <line x1="74" y1="850" x2="254" y2="850" stroke="#e48450"/>
+      <line x1="24" y1="938" x2="130" y2="938" stroke="#a9b9a4"/>
+    </g>
+    <g font-family="Georgia, 'Times New Roman', serif" font-size="150" fill="#1d201d" text-anchor="middle">
+      <rect x="196" y="286" width="88" height="86" rx="10" fill="#efe6d2"/>
+      <text x="240" y="356" fill="#1d201d">{</text>
+    </g>
+  </g>
+  <circle cx="1372" cy="212" r="28" fill="#e48450"/>
+  <g transform="translate(1250 960)" stroke="#efe6d2" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.8">
+    <path d="M0-52V52M-52 0H52M-37-37 37 37M37-37-37 37"/>
+  </g>
+  <text x="108" y="140" font-family="'Courier New', Courier, monospace" font-size="24" letter-spacing="6" fill="#efe6d2">FIELD NOTES — NO. 03</text>
+  <line x1="108" y1="170" x2="500" y2="170" stroke="#efe6d2" stroke-width="2"/>
+  <text x="94" y="566" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="206" fill="#efe6d2">write it</text>
+  <text x="94" y="770" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="206" fill="#e48450">simple.</text>
+  <text x="108" y="1000" font-family="'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="34" letter-spacing="6" fill="#efe6d2">写给自己的代码整洁之道</text>
+  <line x1="108" y1="1050" x2="700" y2="1050" stroke="#efe6d2" stroke-width="2" opacity="0.35"/>
+</svg>

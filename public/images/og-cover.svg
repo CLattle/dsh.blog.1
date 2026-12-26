@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Clattle 个人博客">
+  <rect width="1200" height="630" fill="#e9dec9"/>
+  <rect x="34" y="34" width="1132" height="562" fill="none" stroke="#1e1b17" stroke-width="2" opacity="0.55"/>
+  <circle cx="936" cy="292" r="186" fill="#c65d36"/>
+  <path d="M790 560V350a108 108 0 0 1 216 0v210Z" fill="#1e1b17"/>
+  <circle cx="898" cy="364" r="20" fill="#e9dec9" opacity="0.92"/>
+  <text x="82" y="146" font-family="'Courier New', Courier, monospace" font-size="20" letter-spacing="5" fill="#1e1b17">FIELD NOTES — FROM A QUIET CORNER</text>
+  <line x1="82" y1="172" x2="620" y2="172" stroke="#1e1b17" stroke-width="2"/>
+  <text x="72" y="388" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="212" fill="#1e1b17">Clattle.</text>
+  <text x="82" y="504" font-family="'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="44" letter-spacing="8" fill="#1e1b17">把日子写成可以重读的句子。</text>
+  <text x="84" y="554" font-family="'Courier New', Courier, monospace" font-size="19" letter-spacing="4" fill="#1e1b17" opacity="0.75">记录代码、思考与生活</text>
+</svg>

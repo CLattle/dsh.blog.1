@@ -1,0 +1,14 @@
+# 构建产物（由 npm run build 生成）
+dist/
+
+# 依赖与本地临时文件
+node_modules/
+.npm-cache/
+_vendor_tmp/
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

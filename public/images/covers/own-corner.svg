@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-label="鼠尾草绿底色上的一张浏览器小卡片与一行标题">
+  <defs>
+    <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#1f3329" opacity="0.22"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1200" fill="#c4cdb5"/>
+  <rect x="58" y="58" width="1484" height="1084" fill="none" stroke="#1f3329" stroke-width="2" opacity="0.55"/>
+  <rect x="690" y="110" width="840" height="560" fill="url(#dots)"/>
+  <g transform="rotate(5 1150 610)">
+    <rect x="1022" y="356" width="610" height="640" rx="22" fill="#1f3329" opacity="0.16" transform="translate(18 20)"/>
+    <rect x="900" y="320" width="580" height="650" rx="22" fill="#f3eddc" stroke="#1f3329" stroke-width="4"/>
+    <path d="M900 412H1480" stroke="#1f3329" stroke-width="4"/>
+    <circle cx="944" cy="366" r="12" fill="#c76b3f"/>
+    <circle cx="984" cy="366" r="12" fill="#1f3329" opacity="0.55"/>
+    <circle cx="1024" cy="366" r="12" fill="none" stroke="#1f3329" stroke-width="3"/>
+    <g transform="translate(1190 558)" stroke="#c76b3f" stroke-width="8" stroke-linecap="round" fill="none">
+      <path d="M0-92V92M-92 0H92M-65-65 65 65M65-65-65 65"/>
+    </g>
+    <g stroke="#1f3329" stroke-linecap="round">
+      <line x1="976" y1="760" x2="1404" y2="760" stroke-width="22"/>
+      <line x1="976" y1="816" x2="1240" y2="816" stroke-width="22" opacity="0.4"/>
+      <line x1="976" y1="888" x2="1280" y2="888" stroke-width="22" opacity="0.4"/>
+    </g>
+  </g>
+  <text x="108" y="140" font-family="'Courier New', Courier, monospace" font-size="24" letter-spacing="6" fill="#1f3329">FIELD NOTES — NO. 05</text>
+  <line x1="108" y1="170" x2="500" y2="170" stroke="#1f3329" stroke-width="2"/>
+  <text x="94" y="556" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="206" fill="#1f3329">a corner</text>
+  <text x="94" y="762" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="150" fill="#1f3329">of your own.</text>
+  <text x="108" y="1008" font-family="'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="34" letter-spacing="6" fill="#1f3329">从零开始，搭一个只属于自己的角落</text>
+  <line x1="108" y1="1058" x2="700" y2="1058" stroke="#1f3329" stroke-width="2" opacity="0.4"/>
+</svg>
